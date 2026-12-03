@@ -1,0 +1,9 @@
+source_key,source_name,medium_name,channel_group
+1,google,cpc,Paid Search
+2,partner_blog,referral,Referral
+3,google,organic,Organic Search
+4,facebook,social,Social
+5,direct,(none),Direct
+6,newsletter,email,Email
+7,linkedin,social,Social
+8,bing,organic,Organic Search

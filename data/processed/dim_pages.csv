@@ -1,0 +1,11 @@
+page_key,page_path,page_category,funnel_stage_order
+1,/pricing,Product,2
+2,/,Landing,1
+3,/contact,Company,0
+4,/products,Catalog,2
+5,/cart,Conversion,3
+6,/product-detail,Product,2
+7,/order-confirmation,Conversion,5
+8,/checkout,Conversion,4
+9,/blog,Content,0
+10,/about,Company,0

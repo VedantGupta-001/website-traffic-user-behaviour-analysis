@@ -1,0 +1,32 @@
+{
+  "data_quality": {
+    "raw_rows": 6288,
+    "events_converted_from_non_utc_tz": 3721,
+    "rejected_bot_user_agent": 204,
+    "rejected_invalid_timestamp": 8,
+    "rejected_missing_id": 10,
+    "rejected_missing_page_path": 6,
+    "rejected_duplicate_event_id": 25,
+    "rejected_bot_burst_traffic": 80,
+    "clean_human_events": 5955,
+    "total_rejected": 333
+  },
+  "kpis": {
+    "total_sessions": 1593,
+    "unique_users": 750,
+    "clean_events": 5955,
+    "total_page_views": 4689,
+    "bounce_sessions": 554,
+    "bounce_rate_pct": 34.78,
+    "avg_session_duration_sec": 346.43,
+    "funnel_counts": {
+      "step_1_visit": 1593,
+      "step_2_product": 1191,
+      "step_3_cart": 660,
+      "step_4_checkout": 391,
+      "step_5_purchase": 215
+    },
+    "conversion_rate_pct": 13.5,
+    "total_revenue_usd": 37549.33
+  }
+}

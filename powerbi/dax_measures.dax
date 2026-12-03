@@ -1,0 +1,140 @@
+-- ============================================================================
+-- Project 28: Website Traffic and User Behaviour Analysis
+-- Power BI DAX Measures Library (Reviewed & Hardened)
+-- ============================================================================
+
+-- 1. Core Traffic & Engagement KPIs
+Total Sessions = COUNTROWS(fact_sessions)
+
+Unique Visitors = DISTINCTCOUNT(fact_sessions[user_key])
+
+Total Page Views = SUM(fact_sessions[page_view_count])
+
+Total Events = COUNTROWS(fact_events)
+
+Pages per Session =
+DIVIDE([Total Page Views], [Total Sessions])
+
+Avg Session Duration (Sec) =
+AVERAGE(fact_sessions[session_duration_sec])
+
+Avg Session Duration (Formatted) =
+VAR AvgSecRaw = [Avg Session Duration (Sec)]
+VAR AvgSec = ROUND(AvgSecRaw, 0)
+VAR Mins = INT(AvgSec / 60)
+VAR Secs = MOD(AvgSec, 60)
+RETURN
+    IF(
+        ISBLANK(AvgSecRaw),
+        BLANK(),
+        FORMAT(Mins, "00") & "m " & FORMAT(Secs, "00") & "s"
+    )
+
+-- 2. Bounce Rate KPIs
+Bounce Sessions =
+CALCULATE(
+    COUNTROWS(fact_sessions),
+    fact_sessions[is_bounce] = 1
+)
+
+Bounce Rate % =
+DIVIDE([Bounce Sessions], [Total Sessions])
+
+Engaged Sessions =
+[Total Sessions] - [Bounce Sessions]
+
+-- 3. Conversion Funnel & Abandonment KPIs
+Funnel 1 - Visits =
+SUM(fact_sessions[funnel_step_1_visit])
+
+Funnel 2 - Product Views =
+SUM(fact_sessions[funnel_step_2_product])
+
+Funnel 3 - Add to Carts =
+SUM(fact_sessions[funnel_step_3_cart])
+
+Funnel 4 - Checkouts Started =
+SUM(fact_sessions[funnel_step_4_checkout])
+
+Funnel 5 - Purchases =
+SUM(fact_sessions[funnel_step_5_purchase])
+
+Overall Conversion Rate % =
+DIVIDE([Funnel 5 - Purchases], [Total Sessions])
+
+Visit to Product Rate % =
+DIVIDE([Funnel 2 - Product Views], [Funnel 1 - Visits])
+
+Product to Cart Rate % =
+DIVIDE([Funnel 3 - Add to Carts], [Funnel 2 - Product Views])
+
+-- Industry-standard Cart Abandonment Rate: (Carts - Completed Purchases) / Carts
+-- Guards against zero-cart slices returning 100% via explicit BLANK() check.
+Cart Abandonment Rate % =
+IF(
+    [Funnel 3 - Add to Carts] = 0,
+    BLANK(),
+    DIVIDE([Funnel 3 - Add to Carts] - [Funnel 5 - Purchases], [Funnel 3 - Add to Carts])
+)
+
+Cart-to-Checkout Drop-off % =
+IF(
+    [Funnel 3 - Add to Carts] = 0,
+    BLANK(),
+    DIVIDE([Funnel 3 - Add to Carts] - [Funnel 4 - Checkouts Started], [Funnel 3 - Add to Carts])
+)
+
+Checkout Completion Rate % =
+DIVIDE([Funnel 5 - Purchases], [Funnel 4 - Checkouts Started])
+
+Checkout Abandonment Rate % =
+IF(
+    [Funnel 4 - Checkouts Started] = 0,
+    BLANK(),
+    DIVIDE([Funnel 4 - Checkouts Started] - [Funnel 5 - Purchases], [Funnel 4 - Checkouts Started])
+)
+
+-- 4. Revenue KPIs
+Total Revenue USD =
+SUM(fact_sessions[revenue_usd])
+
+Revenue per Session =
+DIVIDE([Total Revenue USD], [Total Sessions])
+
+Average Order Value =
+DIVIDE([Total Revenue USD], [Funnel 5 - Purchases])
+
+-- 5. Page-Level & Role-Playing Measures (for Page 3: User Behaviour & Top Pages)
+-- Active relationship:    dim_pages[page_key] -> fact_events[page_key]
+-- Inactive relationships: dim_pages[page_key] -> fact_sessions[entry_page_key]
+--                         dim_pages[page_key] -> fact_sessions[exit_page_key]
+
+Page Views (Event Level) =
+CALCULATE(
+    COUNTROWS(fact_events),
+    fact_events[event_type] = "page_view"
+)
+
+Unique Sessions (Page) =
+DISTINCTCOUNT(fact_events[session_id])
+
+Unique Visitors (Page) =
+DISTINCTCOUNT(fact_events[user_key])
+
+Landing Sessions (Entry Page) =
+CALCULATE(
+    [Total Sessions],
+    USERELATIONSHIP(fact_sessions[entry_page_key], dim_pages[page_key])
+)
+
+Landing Bounce Rate % =
+CALCULATE(
+    [Bounce Rate %],
+    USERELATIONSHIP(fact_sessions[entry_page_key], dim_pages[page_key])
+)
+
+Exit Sessions =
+CALCULATE(
+    [Total Sessions],
+    USERELATIONSHIP(fact_sessions[exit_page_key], dim_pages[page_key])
+)

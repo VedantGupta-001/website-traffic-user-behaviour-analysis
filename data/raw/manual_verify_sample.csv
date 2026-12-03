@@ -1,0 +1,15 @@
+event_id,user_id,event_timestamp,user_timezone,page_path,event_type,traffic_source,traffic_medium,device_type,country,user_agent,revenue_usd
+EVT_M01,M_U1,2026-10-10T10:00:00Z,+00:00,/,page_view,google,organic,Desktop,GB,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00
+EVT_M02,M_U1,2026-10-10T10:10:00+00:00,+00:00,/products/,page_view,google,organic,Desktop,GB,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00
+EVT_M01,M_U1,2026-10-10T10:00:00Z,+00:00,/,page_view,google,organic,Desktop,GB,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00
+EVT_M03,M_U1,2026-10-10T10:45:00Z,+00:00,/pricing,page_view,direct,(none),Desktop,GB,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00
+EVT_M04,M_U2,2026-10-11T05:25:00+05:30,+05:30,/,page_view,newsletter,email,Mobile,IN,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00
+EVT_M05,M_U2,2026-10-10T23:59:00Z,+05:30,/products,page_view,newsletter,email,Mobile,IN,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00
+EVT_M06,M_U2,2026-10-11T05:32:00+05:30,+05:30,/product-detail,add_to_cart,newsletter,email,Mobile,IN,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00
+EVT_M07,M_U2,2026-10-11T05:34:00+05:30,+05:30,/cart,page_view,newsletter,email,Mobile,IN,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00
+EVT_M08,M_U2,2026-10-11T05:36:00+05:30,+05:30,/checkout,begin_checkout,newsletter,email,Mobile,IN,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00
+EVT_M09,M_U2,2026-10-11T05:38:00+05:30,+05:30,/order-confirmation,purchase,newsletter,email,Mobile,IN,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,120.00
+EVT_M10,M_U3,2026-10-10T18:00:00-05:00,-05:00,/blog,page_view,linkedin,social,Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00
+EVT_M11,M_BOT1,2026-10-10T12:00:00Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00
+EVT_M12,M_BOT1,2026-10-10T12:00:05Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00
+EVT_M13,M_U3,bad-timestamp,-05:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00

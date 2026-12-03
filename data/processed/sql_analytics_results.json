@@ -1,0 +1,410 @@
+{
+  "kpis": {
+    "total_sessions": 1593,
+    "unique_users": 750,
+    "total_page_views": 4689,
+    "bounce_sessions": 554,
+    "bounce_rate_pct": 34.78,
+    "avg_session_duration_sec": 346.43,
+    "total_conversions": 215,
+    "conversion_rate_pct": 13.5,
+    "total_revenue_usd": 37549.33
+  },
+  "funnel": [
+    {
+      "step_order": 1,
+      "stage_name": "1. Site Visit",
+      "sessions": 1593,
+      "pct_of_visits": 100.0,
+      "step_dropoff_pct": null
+    },
+    {
+      "step_order": 2,
+      "stage_name": "2. Product Viewed",
+      "sessions": 1191,
+      "pct_of_visits": 74.76,
+      "step_dropoff_pct": 25.24
+    },
+    {
+      "step_order": 3,
+      "stage_name": "3. Added to Cart",
+      "sessions": 660,
+      "pct_of_visits": 41.43,
+      "step_dropoff_pct": 44.58
+    },
+    {
+      "step_order": 4,
+      "stage_name": "4. Checkout Started",
+      "sessions": 391,
+      "pct_of_visits": 24.54,
+      "step_dropoff_pct": 40.76
+    },
+    {
+      "step_order": 5,
+      "stage_name": "5. Purchase Complete",
+      "sessions": 215,
+      "pct_of_visits": 13.5,
+      "step_dropoff_pct": 45.01
+    }
+  ],
+  "top_pages": [
+    {
+      "page_path": "/products",
+      "page_category": "Catalog",
+      "total_page_views": 1135,
+      "unique_sessions": 1135,
+      "unique_visitors": 644,
+      "entry_sessions": 344,
+      "exit_sessions": 96,
+      "landing_bounce_rate_pct": 27.91
+    },
+    {
+      "page_path": "/",
+      "page_category": "Landing",
+      "total_page_views": 876,
+      "unique_sessions": 876,
+      "unique_visitors": 566,
+      "entry_sessions": 876,
+      "exit_sessions": 213,
+      "landing_bounce_rate_pct": 24.32
+    },
+    {
+      "page_path": "/product-detail",
+      "page_category": "Product",
+      "total_page_views": 756,
+      "unique_sessions": 756,
+      "unique_visitors": 518,
+      "entry_sessions": 0,
+      "exit_sessions": 96,
+      "landing_bounce_rate_pct": null
+    },
+    {
+      "page_path": "/cart",
+      "page_category": "Conversion",
+      "total_page_views": 660,
+      "unique_sessions": 660,
+      "unique_visitors": 468,
+      "entry_sessions": 0,
+      "exit_sessions": 269,
+      "landing_bounce_rate_pct": null
+    },
+    {
+      "page_path": "/checkout",
+      "page_category": "Conversion",
+      "total_page_views": 391,
+      "unique_sessions": 391,
+      "unique_visitors": 312,
+      "entry_sessions": 0,
+      "exit_sessions": 176,
+      "landing_bounce_rate_pct": null
+    },
+    {
+      "page_path": "/blog",
+      "page_category": "Content",
+      "total_page_views": 267,
+      "unique_sessions": 267,
+      "unique_visitors": 227,
+      "entry_sessions": 267,
+      "exit_sessions": 139,
+      "landing_bounce_rate_pct": 52.06
+    },
+    {
+      "page_path": "/order-confirmation",
+      "page_category": "Conversion",
+      "total_page_views": 215,
+      "unique_sessions": 215,
+      "unique_visitors": 191,
+      "entry_sessions": 0,
+      "exit_sessions": 215,
+      "landing_bounce_rate_pct": null
+    },
+    {
+      "page_path": "/pricing",
+      "page_category": "Product",
+      "total_page_views": 157,
+      "unique_sessions": 157,
+      "unique_visitors": 140,
+      "entry_sessions": 56,
+      "exit_sessions": 157,
+      "landing_bounce_rate_pct": 100.0
+    },
+    {
+      "page_path": "/about",
+      "page_category": "Company",
+      "total_page_views": 139,
+      "unique_sessions": 139,
+      "unique_visitors": 124,
+      "entry_sessions": 50,
+      "exit_sessions": 139,
+      "landing_bounce_rate_pct": 100.0
+    },
+    {
+      "page_path": "/contact",
+      "page_category": "Company",
+      "total_page_views": 93,
+      "unique_sessions": 93,
+      "unique_visitors": 88,
+      "entry_sessions": 0,
+      "exit_sessions": 93,
+      "landing_bounce_rate_pct": null
+    }
+  ],
+  "traffic_sources": [
+    {
+      "channel_group": "Organic Search",
+      "source_name": "google",
+      "medium_name": "organic",
+      "sessions": 440,
+      "unique_users": 348,
+      "bounce_sessions": 146,
+      "bounce_rate_pct": 33.18,
+      "avg_duration_sec": 356.9,
+      "purchases": 58,
+      "conversion_rate_pct": 13.18,
+      "revenue_usd": 10158.0
+    },
+    {
+      "channel_group": "Direct",
+      "source_name": "direct",
+      "medium_name": "(none)",
+      "sessions": 321,
+      "unique_users": 272,
+      "bounce_sessions": 93,
+      "bounce_rate_pct": 28.97,
+      "avg_duration_sec": 379.7,
+      "purchases": 52,
+      "conversion_rate_pct": 16.2,
+      "revenue_usd": 9001.61
+    },
+    {
+      "channel_group": "Paid Search",
+      "source_name": "google",
+      "medium_name": "cpc",
+      "sessions": 273,
+      "unique_users": 235,
+      "bounce_sessions": 94,
+      "bounce_rate_pct": 34.43,
+      "avg_duration_sec": 311.2,
+      "purchases": 30,
+      "conversion_rate_pct": 10.99,
+      "revenue_usd": 4949.18
+    },
+    {
+      "channel_group": "Social",
+      "source_name": "linkedin",
+      "medium_name": "social",
+      "sessions": 140,
+      "unique_users": 130,
+      "bounce_sessions": 68,
+      "bounce_rate_pct": 48.57,
+      "avg_duration_sec": 292.1,
+      "purchases": 15,
+      "conversion_rate_pct": 10.71,
+      "revenue_usd": 2841.28
+    },
+    {
+      "channel_group": "Social",
+      "source_name": "facebook",
+      "medium_name": "social",
+      "sessions": 130,
+      "unique_users": 124,
+      "bounce_sessions": 57,
+      "bounce_rate_pct": 43.85,
+      "avg_duration_sec": 318.3,
+      "purchases": 18,
+      "conversion_rate_pct": 13.85,
+      "revenue_usd": 3195.55
+    },
+    {
+      "channel_group": "Email",
+      "source_name": "newsletter",
+      "medium_name": "email",
+      "sessions": 118,
+      "unique_users": 109,
+      "bounce_sessions": 40,
+      "bounce_rate_pct": 33.9,
+      "avg_duration_sec": 344.8,
+      "purchases": 15,
+      "conversion_rate_pct": 12.71,
+      "revenue_usd": 2541.19
+    },
+    {
+      "channel_group": "Organic Search",
+      "source_name": "bing",
+      "medium_name": "organic",
+      "sessions": 108,
+      "unique_users": 94,
+      "bounce_sessions": 36,
+      "bounce_rate_pct": 33.33,
+      "avg_duration_sec": 374.7,
+      "purchases": 17,
+      "conversion_rate_pct": 15.74,
+      "revenue_usd": 3094.4
+    },
+    {
+      "channel_group": "Referral",
+      "source_name": "partner_blog",
+      "medium_name": "referral",
+      "sessions": 63,
+      "unique_users": 61,
+      "bounce_sessions": 20,
+      "bounce_rate_pct": 31.75,
+      "avg_duration_sec": 389.6,
+      "purchases": 10,
+      "conversion_rate_pct": 15.87,
+      "revenue_usd": 1768.12
+    }
+  ],
+  "devices": [
+    {
+      "device_type": "Desktop",
+      "sessions": 828,
+      "bounce_rate_pct": 34.18,
+      "purchases": 119,
+      "conversion_rate_pct": 14.37,
+      "revenue_usd": 20750.56
+    },
+    {
+      "device_type": "Mobile",
+      "sessions": 635,
+      "bounce_rate_pct": 35.12,
+      "purchases": 78,
+      "conversion_rate_pct": 12.28,
+      "revenue_usd": 13478.72
+    },
+    {
+      "device_type": "Tablet",
+      "sessions": 130,
+      "bounce_rate_pct": 36.92,
+      "purchases": 18,
+      "conversion_rate_pct": 13.85,
+      "revenue_usd": 3320.05
+    }
+  ],
+  "hourly_utc": [
+    {
+      "hour_utc": 0,
+      "sessions": 63,
+      "purchases": 4
+    },
+    {
+      "hour_utc": 1,
+      "sessions": 63,
+      "purchases": 7
+    },
+    {
+      "hour_utc": 2,
+      "sessions": 62,
+      "purchases": 10
+    },
+    {
+      "hour_utc": 3,
+      "sessions": 54,
+      "purchases": 5
+    },
+    {
+      "hour_utc": 4,
+      "sessions": 72,
+      "purchases": 9
+    },
+    {
+      "hour_utc": 5,
+      "sessions": 68,
+      "purchases": 11
+    },
+    {
+      "hour_utc": 6,
+      "sessions": 68,
+      "purchases": 9
+    },
+    {
+      "hour_utc": 7,
+      "sessions": 75,
+      "purchases": 7
+    },
+    {
+      "hour_utc": 8,
+      "sessions": 51,
+      "purchases": 10
+    },
+    {
+      "hour_utc": 9,
+      "sessions": 55,
+      "purchases": 8
+    },
+    {
+      "hour_utc": 10,
+      "sessions": 62,
+      "purchases": 6
+    },
+    {
+      "hour_utc": 11,
+      "sessions": 71,
+      "purchases": 14
+    },
+    {
+      "hour_utc": 12,
+      "sessions": 73,
+      "purchases": 12
+    },
+    {
+      "hour_utc": 13,
+      "sessions": 70,
+      "purchases": 10
+    },
+    {
+      "hour_utc": 14,
+      "sessions": 81,
+      "purchases": 12
+    },
+    {
+      "hour_utc": 15,
+      "sessions": 71,
+      "purchases": 14
+    },
+    {
+      "hour_utc": 16,
+      "sessions": 63,
+      "purchases": 9
+    },
+    {
+      "hour_utc": 17,
+      "sessions": 79,
+      "purchases": 10
+    },
+    {
+      "hour_utc": 18,
+      "sessions": 65,
+      "purchases": 6
+    },
+    {
+      "hour_utc": 19,
+      "sessions": 68,
+      "purchases": 10
+    },
+    {
+      "hour_utc": 20,
+      "sessions": 54,
+      "purchases": 8
+    },
+    {
+      "hour_utc": 21,
+      "sessions": 65,
+      "purchases": 12
+    },
+    {
+      "hour_utc": 22,
+      "sessions": 78,
+      "purchases": 8
+    },
+    {
+      "hour_utc": 23,
+      "sessions": 62,
+      "purchases": 4
+    }
+  ],
+  "session_parity": {
+    "sql_recomputed_sessions": 1593,
+    "python_fact_sessions": 1593
+  }
+}

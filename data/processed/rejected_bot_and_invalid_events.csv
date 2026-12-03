@@ -1,0 +1,334 @@
+event_id,user_id,event_timestamp,user_timezone,page_path,event_type,traffic_source,traffic_medium,device_type,country,user_agent,revenue_usd,reject_reason
+EVT006047,BOT_UA_011,2026-10-19T02:00:34Z,+00:00,/products,page_view,direct,(none),Desktop,US,python-requests/2.31.0,0.00,bot_user_agent
+EVT006250,USR0001,not-a-timestamp,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,invalid_timestamp
+EVT006068,BOT_UA_014,2026-10-04T05:00:50Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006076,BOT_UA_014,2026-10-04T05:02:14Z,+00:00,/about,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006096,BOT_UA_016,2026-10-03T12:02:05Z,+00:00,/products,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT005963,BOT_UA_001,2026-10-27T12:01:29Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006070,BOT_UA_014,2026-10-04T05:01:06Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006158,BOT_UA_022,2026-10-17T10:01:07Z,+00:00,/products,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006255,USR0001,invalid,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,invalid_timestamp
+EVT006133,BOT_UA_020,2026-10-06T15:00:54Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006241,,2026-10-15T12:00:00Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,missing_id
+EVT005965,BOT_UA_002,2026-10-25T00:00:08Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006143,BOT_UA_021,2026-10-21T07:00:22Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006079,BOT_UA_015,2026-10-27T03:00:15Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT006125,BOT_UA_019,2026-10-07T22:02:13Z,+00:00,/about,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006137,BOT_UA_020,2026-10-06T15:01:23Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006019,BOT_UA_008,2026-10-12T15:00:17Z,+00:00,/about,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT005982,BOT_UA_003,2026-10-17T09:00:48Z,+00:00,/blog,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT005979,BOT_UA_003,2026-10-17T09:00:26Z,+00:00,/about,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006072,BOT_UA_014,2026-10-04T05:01:43Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006002,BOT_UA_005,2026-10-11T07:02:07Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006102,BOT_UA_017,2026-10-23T13:00:59Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006132,BOT_UA_020,2026-10-06T15:00:50Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT005964,BOT_UA_001,2026-10-27T12:01:34Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006095,BOT_UA_016,2026-10-03T12:01:50Z,+00:00,/,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006006,BOT_UA_006,2026-10-28T21:00:07Z,+00:00,/,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006246,,2026-10-15T12:00:00Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,missing_id
+EVT006025,BOT_UA_009,2026-10-08T01:00:05Z,+00:00,/blog,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006130,BOT_UA_020,2026-10-06T15:00:23Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006026,BOT_UA_009,2026-10-08T01:00:21Z,+00:00,/blog,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT005980,BOT_UA_003,2026-10-17T09:00:35Z,+00:00,/about,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006122,BOT_UA_019,2026-10-07T22:01:23Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006157,BOT_UA_022,2026-10-17T10:00:54Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT005992,BOT_UA_005,2026-10-11T07:00:18Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006244,,2026-10-15T12:00:00Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,missing_id
+EVT006135,BOT_UA_020,2026-10-06T15:01:03Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT005999,BOT_UA_005,2026-10-11T07:01:31Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT005989,BOT_UA_004,2026-10-05T13:01:14Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT006001,BOT_UA_005,2026-10-11T07:01:55Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006060,BOT_UA_013,2026-10-30T19:00:30Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006016,BOT_UA_007,2026-10-14T00:01:17Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006063,BOT_UA_013,2026-10-30T19:01:10Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006062,BOT_UA_013,2026-10-30T19:00:50Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006145,BOT_UA_021,2026-10-21T07:00:42Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT005975,BOT_UA_002,2026-10-25T00:01:43Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006038,BOT_UA_010,2026-10-09T16:00:59Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT005968,BOT_UA_002,2026-10-25T00:00:39Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006034,BOT_UA_010,2026-10-09T16:00:02Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006147,BOT_UA_021,2026-10-21T07:01:13Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006115,BOT_UA_018,2026-10-12T16:01:05Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT006260,USR0002,2026-10-16T14:22:00Z,+00:00,,page_view,google,organic,Mobile,IN,Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148,0.00,missing_page_path
+EVT006248,,2026-10-15T12:00:00Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,missing_id
+EVT006140,BOT_UA_020,2026-10-06T15:02:07Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT005957,BOT_UA_001,2026-10-27T12:00:19Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006048,BOT_UA_011,2026-10-19T02:00:54Z,+00:00,/about,page_view,direct,(none),Desktop,US,python-requests/2.31.0,0.00,bot_user_agent
+EVT006058,BOT_UA_013,2026-10-30T19:00:16Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT005966,BOT_UA_002,2026-10-25T00:00:17Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006045,BOT_UA_011,2026-10-19T02:00:22Z,+00:00,/products,page_view,direct,(none),Desktop,US,python-requests/2.31.0,0.00,bot_user_agent
+EVT005986,BOT_UA_004,2026-10-05T13:00:37Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT006020,BOT_UA_008,2026-10-12T15:00:30Z,+00:00,/about,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006057,BOT_UA_012,2026-10-07T04:01:49Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006256,USR0001,null,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,invalid_timestamp
+EVT006009,BOT_UA_006,2026-10-28T21:00:26Z,+00:00,/about,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006056,BOT_UA_012,2026-10-07T04:01:34Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006127,BOT_UA_019,2026-10-07T22:02:43Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006109,BOT_UA_018,2026-10-12T16:00:21Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT000186,USR0020,2026-10-22T09:50:15Z,+00:00,/cart,page_view,direct,(none),Mobile,GB,Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 Chrome/126.0.0.0 Mobile Safari/537.36,0.00,duplicate_event_id
+EVT005970,BOT_UA_002,2026-10-25T00:00:51Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006003,BOT_UA_005,2026-10-11T07:02:19Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006008,BOT_UA_006,2026-10-28T21:00:23Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006032,BOT_UA_009,2026-10-08T01:01:37Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006000,BOT_UA_005,2026-10-11T07:01:42Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT005987,BOT_UA_004,2026-10-05T13:00:51Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT006087,BOT_UA_016,2026-10-03T12:00:15Z,+00:00,/about,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006114,BOT_UA_018,2026-10-12T16:01:00Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT006261,USR0002,2026-10-16T14:22:00Z,+00:00,,page_view,google,organic,Mobile,IN,Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148,0.00,missing_page_path
+EVT006112,BOT_UA_018,2026-10-12T16:00:40Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT006124,BOT_UA_019,2026-10-07T22:01:53Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT000392,USR0050,2026-10-10T14:28:40-05:00,-05:00,/,page_view,partner_blog,referral,Desktop,CA,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,duplicate_event_id
+EVT006064,BOT_UA_014,2026-10-04T05:00:08Z,+00:00,/blog,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006014,BOT_UA_007,2026-10-14T00:00:55Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006154,BOT_UA_022,2026-10-17T10:00:18Z,+00:00,/about,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006258,USR0002,2026-10-16T14:22:00Z,+00:00,,page_view,google,organic,Mobile,IN,Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148,0.00,missing_page_path
+EVT006099,BOT_UA_017,2026-10-23T13:00:20Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006101,BOT_UA_017,2026-10-23T13:00:44Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006035,BOT_UA_010,2026-10-09T16:00:18Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006108,BOT_UA_018,2026-10-12T16:00:15Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT006247,,2026-10-15T12:00:00Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,missing_id
+EVT006029,BOT_UA_009,2026-10-08T01:00:47Z,+00:00,/products,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006138,BOT_UA_020,2026-10-06T15:01:34Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006253,USR0001,N/A,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,invalid_timestamp
+EVT000003,USR0002,2026-10-12T07:47:36-05:00,-05:00,/products,page_view,partner_blog,referral,Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,duplicate_event_id
+EVT005959,BOT_UA_001,2026-10-27T12:00:39Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006044,BOT_UA_011,2026-10-19T02:00:07Z,+00:00,/,page_view,direct,(none),Desktop,US,python-requests/2.31.0,0.00,bot_user_agent
+EVT006156,BOT_UA_022,2026-10-17T10:00:41Z,+00:00,/,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006118,BOT_UA_019,2026-10-07T22:00:35Z,+00:00,/about,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006049,BOT_UA_011,2026-10-19T02:01:05Z,+00:00,/,page_view,direct,(none),Desktop,US,python-requests/2.31.0,0.00,bot_user_agent
+EVT006071,BOT_UA_014,2026-10-04T05:01:25Z,+00:00,/,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006107,BOT_UA_018,2026-10-12T16:00:04Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT006251,USR0001,2026-13-45T99:00:00Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,invalid_timestamp
+EVT006069,BOT_UA_014,2026-10-04T05:00:57Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006081,BOT_UA_015,2026-10-27T03:00:34Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT006054,BOT_UA_012,2026-10-07T04:01:08Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT005958,BOT_UA_001,2026-10-27T12:00:35Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006090,BOT_UA_016,2026-10-03T12:00:49Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT000138,USR0014,2026-10-25T19:27:18+01:00,+01:00,/checkout,begin_checkout,direct,(none),Mobile,DE,Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 Chrome/126.0.0.0 Mobile Safari/537.36,0.00,duplicate_event_id
+EVT006159,BOT_UA_022,2026-10-17T10:01:26Z,+00:00,/about,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006053,BOT_UA_012,2026-10-07T04:00:49Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006080,BOT_UA_015,2026-10-27T03:00:18Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT006117,BOT_UA_019,2026-10-07T22:00:23Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006144,BOT_UA_021,2026-10-21T07:00:26Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT005971,BOT_UA_002,2026-10-25T00:01:00Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT005985,BOT_UA_004,2026-10-05T13:00:24Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT006018,BOT_UA_008,2026-10-12T15:00:12Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006040,BOT_UA_010,2026-10-09T16:01:20Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006092,BOT_UA_016,2026-10-03T12:01:10Z,+00:00,/about,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006249,,2026-10-15T12:00:00Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,missing_id
+EVT006150,BOT_UA_021,2026-10-21T07:01:31Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006097,BOT_UA_016,2026-10-03T12:02:25Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006141,BOT_UA_021,2026-10-21T07:00:12Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006103,BOT_UA_017,2026-10-23T13:01:06Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006123,BOT_UA_019,2026-10-07T22:01:37Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT005962,BOT_UA_001,2026-10-27T12:01:09Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006023,BOT_UA_008,2026-10-12T15:01:02Z,+00:00,/products,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT000279,USR0035,2026-10-09T00:29:34Z,+00:00,/pricing,page_view,linkedin,social,Desktop,GB,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,duplicate_event_id
+EVT006036,BOT_UA_010,2026-10-09T16:00:34Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006077,BOT_UA_014,2026-10-04T05:02:17Z,+00:00,/about,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT005967,BOT_UA_002,2026-10-25T00:00:30Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT005960,BOT_UA_001,2026-10-27T12:00:44Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT000413,USR0051,2026-10-24T14:18:32Z,-05:00,/about,page_view,bing,organic,Desktop,US,Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5) AppleWebKit/605.1.15 Safari/605.1.15,0.00,duplicate_event_id
+EVT006010,BOT_UA_006,2026-10-28T21:00:30Z,+00:00,/,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006066,BOT_UA_014,2026-10-04T05:00:22Z,+00:00,/products,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT000398,USR0050,2026-10-10T17:38:03-05:00,-05:00,/contact,page_view,google,cpc,Desktop,CA,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,duplicate_event_id
+EVT006024,BOT_UA_008,2026-10-12T15:01:13Z,+00:00,/products,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006050,BOT_UA_012,2026-10-07T04:00:07Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006110,BOT_UA_018,2026-10-12T16:00:30Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT000330,USR0042,2026-10-24T01:06:39-05:00,-05:00,/product-detail,page_view,google,organic,Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,duplicate_event_id
+EVT006252,USR0001,,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,invalid_timestamp
+EVT005976,BOT_UA_002,2026-10-25T00:01:50Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006039,BOT_UA_010,2026-10-09T16:01:06Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006067,BOT_UA_014,2026-10-04T05:00:36Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006254,USR0001,2026/99/01,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,invalid_timestamp
+EVT006262,USR0002,2026-10-16T14:22:00Z,+00:00,,page_view,google,organic,Mobile,IN,Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148,0.00,missing_page_path
+EVT006086,BOT_UA_015,2026-10-27T03:01:11Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT005977,BOT_UA_002,2026-10-25T00:01:58Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT005997,BOT_UA_005,2026-10-11T07:01:05Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006012,BOT_UA_007,2026-10-14T00:00:15Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006100,BOT_UA_017,2026-10-23T13:00:27Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006134,BOT_UA_020,2026-10-06T15:01:00Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT005998,BOT_UA_005,2026-10-11T07:01:16Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT005956,BOT_UA_001,2026-10-27T12:00:12Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006126,BOT_UA_019,2026-10-07T22:02:32Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006046,BOT_UA_011,2026-10-19T02:00:26Z,+00:00,/blog,page_view,direct,(none),Desktop,US,python-requests/2.31.0,0.00,bot_user_agent
+EVT006146,BOT_UA_021,2026-10-21T07:01:01Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006151,BOT_UA_021,2026-10-21T07:01:41Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006041,BOT_UA_010,2026-10-09T16:01:26Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006061,BOT_UA_013,2026-10-30T19:00:48Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006078,BOT_UA_015,2026-10-27T03:00:08Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT006148,BOT_UA_021,2026-10-21T07:01:17Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006257,USR0001,0000-00-00,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,invalid_timestamp
+EVT006089,BOT_UA_016,2026-10-03T12:00:37Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006093,BOT_UA_016,2026-10-03T12:01:24Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT005994,BOT_UA_005,2026-10-11T07:00:38Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006094,BOT_UA_016,2026-10-03T12:01:40Z,+00:00,/,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT005981,BOT_UA_003,2026-10-17T09:00:39Z,+00:00,/blog,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006104,BOT_UA_017,2026-10-23T13:01:25Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006153,BOT_UA_022,2026-10-17T10:00:13Z,+00:00,/about,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006240,,2026-10-15T12:00:00Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,missing_id
+EVT005995,BOT_UA_005,2026-10-11T07:00:57Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006142,BOT_UA_021,2026-10-21T07:00:19Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006136,BOT_UA_020,2026-10-06T15:01:19Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT000255,USR0033,2026-10-11 15:39:30-05:00,-05:00,/product-detail,page_view,google,cpc,Desktop,CA,Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5) AppleWebKit/605.1.15 Safari/605.1.15,0.00,duplicate_event_id
+EVT006155,BOT_UA_022,2026-10-17T10:00:34Z,+00:00,/,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006152,BOT_UA_021,2026-10-21T07:01:45Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006139,BOT_UA_020,2026-10-06T15:01:54Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006091,BOT_UA_016,2026-10-03T12:01:07Z,+00:00,/products,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006084,BOT_UA_015,2026-10-27T03:01:01Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT006121,BOT_UA_019,2026-10-07T22:01:12Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006013,BOT_UA_007,2026-10-14T00:00:35Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006015,BOT_UA_007,2026-10-14T00:01:01Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT000473,USR0056,2026-10-27T14:25:17Z,-05:00,/ABOUT/,page_view,facebook,social,Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,duplicate_event_id
+EVT006116,BOT_UA_019,2026-10-07T22:00:19Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT000140,USR0014,2026-10-25T19:31:16+01:00,+01:00,/order-confirmation,purchase,direct,(none),Mobile,DE,Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 Chrome/126.0.0.0 Mobile Safari/537.36,42.62,duplicate_event_id
+EVT006085,BOT_UA_015,2026-10-27T03:01:06Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT006131,BOT_UA_020,2026-10-06T15:00:39Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006033,BOT_UA_009,2026-10-08T01:01:57Z,+00:00,/blog,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006059,BOT_UA_013,2026-10-30T19:00:27Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006004,BOT_UA_005,2026-10-11T07:02:21Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT005991,BOT_UA_004,2026-10-05T13:01:41Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT006027,BOT_UA_009,2026-10-08T01:00:36Z,+00:00,/blog,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT005984,BOT_UA_004,2026-10-05T13:00:04Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT005973,BOT_UA_002,2026-10-25T00:01:23Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT000294,USR0037,2026-10-10T03:32:19-05:00,-05:00,/product-detail,page_view,direct,(none),Mobile,US,Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148,0.00,duplicate_event_id
+EVT006245,,2026-10-15T12:00:00Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,missing_id
+EVT005978,BOT_UA_003,2026-10-17T09:00:09Z,+00:00,/products,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT000035,USR0005,2026-10-09T20:59:13Z,-05:00,/order-confirmation,page_view,google,organic,Desktop,US,Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5) AppleWebKit/605.1.15 Safari/605.1.15,0.00,duplicate_event_id
+EVT000245,USR0032,2026-10-17T13:28:26Z,+01:00,/product-detail,page_view,google,cpc,Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,duplicate_event_id
+EVT005993,BOT_UA_005,2026-10-11T07:00:21Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006082,BOT_UA_015,2026-10-27T03:00:38Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT005961,BOT_UA_001,2026-10-27T12:00:58Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006129,BOT_UA_020,2026-10-06T15:00:21Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006055,BOT_UA_012,2026-10-07T04:01:27Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT000065,USR0008,2026-10-02T13:30:22Z,+00:00,/PRODUCT-DETAIL,add_to_cart,google,organic,Mobile,GB,Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 Chrome/126.0.0.0 Mobile Safari/537.36,0.00,duplicate_event_id
+EVT006028,BOT_UA_009,2026-10-08T01:00:39Z,+00:00,/,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT000146,USR0014,2026-10-27T12:28:09Z,+01:00,/cart,page_view,google,organic,Mobile,DE,Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 Chrome/126.0.0.0 Mobile Safari/537.36,0.00,duplicate_event_id
+EVT006149,BOT_UA_021,2026-10-21T07:01:20Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT000056,USR0007,2026-10-15T10:06:21-05:00,-05:00,/product-detail,page_view,direct,(none),Mobile,US,Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148,0.00,duplicate_event_id
+EVT000344,USR0045,2026-10-18T09:55:15-05:00,-05:00,/product-detail,page_view,google,organic,Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,duplicate_event_id
+EVT006031,BOT_UA_009,2026-10-08T01:01:19Z,+00:00,/products,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006021,BOT_UA_008,2026-10-12T15:00:40Z,+00:00,/,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006017,BOT_UA_007,2026-10-14T00:01:32Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006011,BOT_UA_006,2026-10-28T21:00:40Z,+00:00,/about,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT005983,BOT_UA_003,2026-10-17T09:01:07Z,+00:00,/,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006005,BOT_UA_005,2026-10-11T07:02:41Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT000168,USR0017,2026-10-21T01:47:06-05:00,-05:00,/product-detail,page_view,direct,(none),Mobile,US,Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 Chrome/126.0.0.0 Mobile Safari/537.36,0.00,duplicate_event_id
+EVT006051,BOT_UA_012,2026-10-07T04:00:12Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006106,BOT_UA_017,2026-10-23T13:01:48Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT005996,BOT_UA_005,2026-10-11T07:01:02Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006075,BOT_UA_014,2026-10-04T05:02:09Z,+00:00,/blog,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006030,BOT_UA_009,2026-10-08T01:01:00Z,+00:00,/,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT000039,USR0005,2026-10-09T19:24:01-05:00,-05:00,/product-detail,add_to_cart,google,cpc,Desktop,US,Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5) AppleWebKit/605.1.15 Safari/605.1.15,0.00,duplicate_event_id
+EVT006263,USR0002,2026-10-16T14:22:00Z,+00:00,,page_view,google,organic,Mobile,IN,Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148,0.00,missing_page_path
+EVT000046,USR0006,2026-10-26 02:55:06+08:00,+08:00,/,page_view,google,cpc,Desktop,SG,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,duplicate_event_id
+EVT006043,BOT_UA_010,2026-10-09T16:01:59Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006074,BOT_UA_014,2026-10-04T05:02:02Z,+00:00,/,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006259,USR0002,2026-10-16T14:22:00Z,+00:00,,page_view,google,organic,Mobile,IN,Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148,0.00,missing_page_path
+EVT005974,BOT_UA_002,2026-10-25T00:01:26Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006083,BOT_UA_015,2026-10-27T03:00:53Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT006007,BOT_UA_006,2026-10-28T21:00:13Z,+00:00,/products,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006113,BOT_UA_018,2026-10-12T16:00:55Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT006242,,2026-10-15T12:00:00Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,missing_id
+EVT006098,BOT_UA_017,2026-10-23T13:00:15Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006022,BOT_UA_008,2026-10-12T15:00:50Z,+00:00,/products,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT000394,USR0050,2026-10-10T14:32:41-05:00,-05:00,/product-detail,page_view,partner_blog,referral,Desktop,CA,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,duplicate_event_id
+EVT000191,USR0020,2026-10-24T15:01:15Z,+00:00,/checkout,begin_checkout,google,organic,Mobile,GB,Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 Chrome/126.0.0.0 Mobile Safari/537.36,0.00,duplicate_event_id
+EVT005972,BOT_UA_002,2026-10-25T00:01:06Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006065,BOT_UA_014,2026-10-04T05:00:15Z,+00:00,/pricing,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006119,BOT_UA_019,2026-10-07T22:00:48Z,+00:00,/about,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT006042,BOT_UA_010,2026-10-09T16:01:42Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006088,BOT_UA_016,2026-10-03T12:00:20Z,+00:00,/about,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT005990,BOT_UA_004,2026-10-05T13:01:32Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT006073,BOT_UA_014,2026-10-04T05:01:59Z,+00:00,/blog,page_view,direct,(none),Desktop,US,curl/8.4.0,0.00,bot_user_agent
+EVT006037,BOT_UA_010,2026-10-09T16:00:50Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006243,,2026-10-15T12:00:00Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,missing_id
+EVT006120,BOT_UA_019,2026-10-07T22:01:08Z,+00:00,/about,page_view,direct,(none),Desktop,US,Scrapy/2.11.1 (+https://scrapy.org),0.00,bot_user_agent
+EVT000045,USR0006,2026-10-24T22:53:06+08:00,+08:00,/cart,page_view,google,organic,Desktop,SG,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,duplicate_event_id
+EVT005988,BOT_UA_004,2026-10-05T13:01:00Z,+00:00,/about,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT005969,BOT_UA_002,2026-10-25T00:00:44Z,+00:00,/blog,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006105,BOT_UA_017,2026-10-23T13:01:36Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/125.0.0.0 Safari/537.36,0.00,bot_user_agent
+EVT006111,BOT_UA_018,2026-10-12T16:00:35Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),0.00,bot_user_agent
+EVT006052,BOT_UA_012,2026-10-07T04:00:31Z,+00:00,/products,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT006128,BOT_UA_020,2026-10-06T15:00:07Z,+00:00,/,page_view,direct,(none),Desktop,US,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),0.00,bot_user_agent
+EVT000145,USR0014,2026-10-27T12:24:53Z,+01:00,/product-detail,add_to_cart,google,organic,Mobile,DE,Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 Chrome/126.0.0.0 Mobile Safari/537.36,0.00,duplicate_event_id
+EVT006178,BOT_BURST_02,2026-10-25T20:00:00.600000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006194,BOT_BURST_03,2026-10-13T05:00:00.600000+00:00,+00:00,/products,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006195,BOT_BURST_03,2026-10-13T05:00:00.900000+00:00,+00:00,/pricing,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006225,BOT_BURST_05,2026-10-26T03:00:00.300000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006161,BOT_BURST_01,2026-10-05T02:00:00.300000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006179,BOT_BURST_02,2026-10-25T20:00:00.900000+00:00,+00:00,/products,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006229,BOT_BURST_05,2026-10-26T03:00:01.500000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006173,BOT_BURST_01,2026-10-05T02:00:03.900000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006227,BOT_BURST_05,2026-10-26T03:00:00.900000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006190,BOT_BURST_02,2026-10-25T20:00:04.200000+00:00,+00:00,/pricing,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006200,BOT_BURST_03,2026-10-13T05:00:02.400000+00:00,+00:00,/products,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006207,BOT_BURST_03,2026-10-13T05:00:04.500000+00:00,+00:00,/product-detail,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006222,BOT_BURST_04,2026-10-03T03:00:04.200000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006212,BOT_BURST_04,2026-10-03T03:00:01.200000+00:00,+00:00,/product-detail,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006160,BOT_BURST_01,2026-10-05T02:00:00+00:00,+00:00,/product-detail,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006208,BOT_BURST_04,2026-10-03T03:00:00+00:00,+00:00,/product-detail,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006230,BOT_BURST_05,2026-10-26T03:00:01.800000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006231,BOT_BURST_05,2026-10-26T03:00:02.100000+00:00,+00:00,/pricing,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006219,BOT_BURST_04,2026-10-03T03:00:03.300000+00:00,+00:00,/products,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006204,BOT_BURST_03,2026-10-13T05:00:03.600000+00:00,+00:00,/pricing,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006199,BOT_BURST_03,2026-10-13T05:00:02.100000+00:00,+00:00,/product-detail,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006193,BOT_BURST_03,2026-10-13T05:00:00.300000+00:00,+00:00,/pricing,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006217,BOT_BURST_04,2026-10-03T03:00:02.700000+00:00,+00:00,/product-detail,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006210,BOT_BURST_04,2026-10-03T03:00:00.600000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006205,BOT_BURST_03,2026-10-13T05:00:03.900000+00:00,+00:00,/products,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006182,BOT_BURST_02,2026-10-25T20:00:01.800000+00:00,+00:00,/pricing,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006165,BOT_BURST_01,2026-10-05T02:00:01.500000+00:00,+00:00,/product-detail,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006163,BOT_BURST_01,2026-10-05T02:00:00.900000+00:00,+00:00,/products,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006192,BOT_BURST_03,2026-10-13T05:00:00+00:00,+00:00,/products,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006201,BOT_BURST_03,2026-10-13T05:00:02.700000+00:00,+00:00,/product-detail,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006167,BOT_BURST_01,2026-10-05T02:00:02.100000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006181,BOT_BURST_02,2026-10-25T20:00:01.500000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006196,BOT_BURST_03,2026-10-13T05:00:01.200000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006180,BOT_BURST_02,2026-10-25T20:00:01.200000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006206,BOT_BURST_03,2026-10-13T05:00:04.200000+00:00,+00:00,/pricing,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006203,BOT_BURST_03,2026-10-13T05:00:03.300000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006226,BOT_BURST_05,2026-10-26T03:00:00.600000+00:00,+00:00,/product-detail,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006223,BOT_BURST_04,2026-10-03T03:00:04.500000+00:00,+00:00,/products,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006233,BOT_BURST_05,2026-10-26T03:00:02.700000+00:00,+00:00,/product-detail,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006175,BOT_BURST_01,2026-10-05T02:00:04.500000+00:00,+00:00,/products,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006188,BOT_BURST_02,2026-10-25T20:00:03.600000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006174,BOT_BURST_01,2026-10-05T02:00:04.200000+00:00,+00:00,/products,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006238,BOT_BURST_05,2026-10-26T03:00:04.200000+00:00,+00:00,/pricing,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006164,BOT_BURST_01,2026-10-05T02:00:01.200000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006216,BOT_BURST_04,2026-10-03T03:00:02.400000+00:00,+00:00,/product-detail,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006187,BOT_BURST_02,2026-10-25T20:00:03.300000+00:00,+00:00,/product-detail,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006197,BOT_BURST_03,2026-10-13T05:00:01.500000+00:00,+00:00,/pricing,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006191,BOT_BURST_02,2026-10-25T20:00:04.500000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006184,BOT_BURST_02,2026-10-25T20:00:02.400000+00:00,+00:00,/pricing,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006214,BOT_BURST_04,2026-10-03T03:00:01.800000+00:00,+00:00,/pricing,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006211,BOT_BURST_04,2026-10-03T03:00:00.900000+00:00,+00:00,/products,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006171,BOT_BURST_01,2026-10-05T02:00:03.300000+00:00,+00:00,/products,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006228,BOT_BURST_05,2026-10-26T03:00:01.200000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006186,BOT_BURST_02,2026-10-25T20:00:03+00:00,+00:00,/products,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006198,BOT_BURST_03,2026-10-13T05:00:01.800000+00:00,+00:00,/product-detail,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006169,BOT_BURST_01,2026-10-05T02:00:02.700000+00:00,+00:00,/pricing,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006224,BOT_BURST_05,2026-10-26T03:00:00+00:00,+00:00,/products,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006209,BOT_BURST_04,2026-10-03T03:00:00.300000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006215,BOT_BURST_04,2026-10-03T03:00:02.100000+00:00,+00:00,/pricing,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006232,BOT_BURST_05,2026-10-26T03:00:02.400000+00:00,+00:00,/products,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006236,BOT_BURST_05,2026-10-26T03:00:03.600000+00:00,+00:00,/products,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006202,BOT_BURST_03,2026-10-13T05:00:03+00:00,+00:00,/product-detail,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006176,BOT_BURST_02,2026-10-25T20:00:00+00:00,+00:00,/pricing,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006218,BOT_BURST_04,2026-10-03T03:00:03+00:00,+00:00,/product-detail,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006234,BOT_BURST_05,2026-10-26T03:00:03+00:00,+00:00,/products,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006168,BOT_BURST_01,2026-10-05T02:00:02.400000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006220,BOT_BURST_04,2026-10-03T03:00:03.600000+00:00,+00:00,/products,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006172,BOT_BURST_01,2026-10-05T02:00:03.600000+00:00,+00:00,/pricing,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006213,BOT_BURST_04,2026-10-03T03:00:01.500000+00:00,+00:00,/products,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006183,BOT_BURST_02,2026-10-25T20:00:02.100000+00:00,+00:00,/products,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006237,BOT_BURST_05,2026-10-26T03:00:03.900000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006177,BOT_BURST_02,2026-10-25T20:00:00.300000+00:00,+00:00,/product-detail,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006239,BOT_BURST_05,2026-10-26T03:00:04.500000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006170,BOT_BURST_01,2026-10-05T02:00:03+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006166,BOT_BURST_01,2026-10-05T02:00:01.800000+00:00,+00:00,/pricing,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006221,BOT_BURST_04,2026-10-03T03:00:03.900000+00:00,+00:00,/,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006189,BOT_BURST_02,2026-10-25T20:00:03.900000+00:00,+00:00,/product-detail,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006162,BOT_BURST_01,2026-10-05T02:00:00.600000+00:00,+00:00,/product-detail,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006235,BOT_BURST_05,2026-10-26T03:00:03.300000+00:00,+00:00,/pricing,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic
+EVT006185,BOT_BURST_02,2026-10-25T20:00:02.700000+00:00,+00:00,/product-detail,page_view,direct,(none),Desktop,DE,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36,0.00,bot_burst_traffic

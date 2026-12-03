@@ -1,0 +1,7 @@
+# Core pipeline, SQL verification, report generation, and unit tests run on
+# Python 3.11+ standard library with zero external runtime dependencies.
+#
+# Optional packages for running the interactive Jupyter Notebook or Power BI prep:
+jupyter>=1.0.0
+pandas>=2.0.0
+oracledb>=2.0.0
